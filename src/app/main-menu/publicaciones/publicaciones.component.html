@@ -1,0 +1,82 @@
+<div class="column-layout publicaciones-content">
+  <h3 class="content">
+    Publicaciones
+  </h3>
+  <igx-input-group type="border" class="new-post-input">
+    <label igxLabel>Comparte tu experiencia</label>
+    <textarea placeholder="Qué lugares visitaste?" igxInput></textarea>
+  </igx-input-group>
+  <div class="row-layout post-actions">
+    <button igxIconButton="flat">
+      <igx-icon>
+        image
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat">
+      <igx-icon>
+        videocam
+      </igx-icon>
+    </button>
+    <button igxButton="contained" type="button" class="publish-button">
+      Publicar
+    </button>
+  </div>
+  @for (item of generate3UserPostsWithAuthorProfilePicTePosts; track item) {
+    <igx-card class="user-post-card1">
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          Maria Lopez
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          &#64;marialpz
+        </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <div class="column-layout post-content1">
+          <p class="content">
+            ¡Increíble vista desde el Mirador del Cóndor! Totalmente recomendado para los amantes de la naturaleza y la fotografía. 📍 34.0522, -118.2437
+          </p>
+        </div>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart></ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite_border
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              chat_bubble_outline
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>
+<div class="column-layout column-layout-podp4p">
+  <h3 class="title-oar35d">
+    Publicaciones
+  </h3>
+  <div class="row-layout row-layout-4cxl5l">
+    <button igxButton="contained" type="button" class="publish-button">
+      <igx-icon>
+        add_a_photo
+      </igx-icon>
+      <span>Subir foto</span>
+    </button>
+    <button igxButton="contained" type="button" class="publish-button">
+      <igx-icon>
+        videocam
+      </igx-icon>
+      <span>Subir video</span>
+    </button>
+  </div>
+</div>

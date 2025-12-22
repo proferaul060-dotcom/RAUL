@@ -1,0 +1,77 @@
+<igx-navbar class="main-nav-bar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="mainNavDrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      WEEKEND
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat">
+    <igx-icon>
+      search
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      favorite
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      more_vert
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="row-layout horizontal-group">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #mainNavDrawer class="main-nav-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [routerLink]="[`/main-menu/turismo`]" [active]="isActive(`/main-menu/turismo`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Turismo</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-menu/eventos`]" [active]="isActive(`/main-menu/eventos`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Eventos</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-menu/fiestas`]" [active]="isActive(`/main-menu/fiestas`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Fiestas</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-menu/semanalmente`]" [active]="isActive(`/main-menu/semanalmente`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Semanalmente</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-menu/publicaciones`]" [active]="isActive(`/main-menu/publicaciones`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Publicaciones</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Chat Integrado</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-menu/hungry`]" [active]="isActive(`/main-menu/hungry`)">
+        <igx-icon class="icon">
+          account_circle
+        </igx-icon>
+        <span>Hungry</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="page-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

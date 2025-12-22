@@ -1,0 +1,53 @@
+<div class="row-layout registration-form-container">
+  <div class="column-layout registration-card">
+    <div class="column-layout registration-header">
+      <h4 class="content">
+        Registro de Datos Personales
+      </h4>
+      <h6 class="content">
+        Completa tu perfil
+      </h6>
+    </div>
+    <div class="column-layout registration-input-fields">
+      <igx-input-group type="border" class="full-name-input">
+        <input type="text" [(ngModel)]="value" placeholder="Enter your full name" required="true" igxInput #igxInput />
+        <label igxLabel>Full Name</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="email" [(ngModel)]="value1" placeholder="your.email@example.com" required="true" igxInput #igxInput1 />
+        <label igxLabel>Email address</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="password" [(ngModel)]="value2" placeholder="Create a password" required="true" igxInput #igxInput2 />
+        <label igxLabel>Password</label>
+        @if (igxInput2.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="password" [(ngModel)]="value3" placeholder="Confirm your password" required="true" igxInput #igxInput3 />
+        <label igxLabel>Password</label>
+        @if (igxInput3.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <button igxButton="contained" type="button" class="create-account-button">
+        Create account
+      </button>
+    </div>
+    <div class="row-layout already-have-account">
+      <p class="ig-typography__body-2 content">
+        Already have an account?
+      </p>
+      <a target="_blank" [routerLink]="[`/login-view`]" class="ig-typography__body-2 sign-in-link">
+        Sign in
+      </a>
+    </div>
+  </div>
+</div>

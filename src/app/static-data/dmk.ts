@@ -1,0 +1,3 @@
+export const DMK: Record<string, any> = {
+  'RegionalPartiesType': [{"title":"Shiv Sena","location":"Maharashtra","description":"A prominent regional party advocating for the rights of Marathi people and promoting regional pride.","image":"https://example.com/images/shiv_sena.jpg"},{"title":"Dravida Munnetra Kazhagam (DMK)","location":"Tamil Nadu","description":"A major political force in Tamil Nadu focused on social justice, Tamil identity, and regional development.","image":"https://example.com/images/dmk.jpg"},{"title":"Telangana Rashtra Samithi (TRS)","location":"Telangana","description":"The party instrumental in the creation of Telangana state, focusing on regional autonomy and development.","image":"https://example.com/images/trs.jpg"}],
+};
