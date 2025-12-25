@@ -1,0 +1,36 @@
+:host {
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.profile_content_column {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.profile_title {
+  height: max-content;
+  min-width: min-content;
+}
+.profile_name_input {
+  height: max-content;
+  min-width: min-content;
+}
+.save_profile_button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}

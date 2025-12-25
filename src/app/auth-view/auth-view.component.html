@@ -1,0 +1,53 @@
+<div class="row-layout login_form_container">
+  <div class="column-layout login_card_column">
+    <h4 class="content">
+      Inicia Sesión
+    </h4>
+    <div class="column-layout login_inputs_column">
+      <igx-input-group type="border" class="email_input">
+        <input type="email" [(ngModel)]="value" required="true" igxInput #igxInput />
+        <label igxLabel>Email address</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="email_input">
+        <input type="password" [(ngModel)]="value1" required="true" igxInput #igxInput1 />
+        <label igxLabel>Password</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>Este campo es obligatorio</igx-hint>
+        }
+      </igx-input-group>
+      <div class="row-layout remember_forgot_row">
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="remember_me_checkbox">
+          Remember me
+        </igx-checkbox>
+        <a target="_blank" class="ig-typography__body-2 forgot_password_link">
+          Forgot your password?
+        </a>
+      </div>
+      <button igxButton="contained" type="button" class="sign_in_button">
+        Sign in
+      </button>
+      <div class="row-layout social_login_buttons">
+        <button igxIconButton="contained" class="facebook_login_button">
+          <igx-icon family="imx-icon" name="imx-facebook-messenger"></igx-icon>
+        </button>
+        <button igxIconButton="contained" class="facebook_login_button">
+          <igx-icon>
+            mail
+          </igx-icon>
+        </button>
+      </div>
+    </div>
+    <div class="row-layout no_account_row">
+      <p class="ig-typography__body-2 content">
+        Don't have an account?
+      </p>
+      <a target="_blank" [routerLink]="[`/registration-view`]" class="ig-typography__body-2 create_account_link">
+        Create new account
+      </a>
+    </div>
+  </div>
+</div>
+<img src="/assets/Auto%20generated%20image%20for%2001a4ed12-4280-4875-b5e0-156e073d5c3a-7c37f7de-1706-46dc-8b0b-ad454d81f7dc.png" alt="" class="security_image" />
