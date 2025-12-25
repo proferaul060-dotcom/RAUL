@@ -1,0 +1,35 @@
+<div class="column-layout tourism_page_content">
+  <h3 class="content">
+    Turismo
+  </h3>
+  @for (item of machuPicchuLatinAmericaTouristAttractions; track item) {
+    <igx-card class="tourism_card_template">
+      <igx-card-media height="250px" class="media-content">
+        <img src="/assets/Auto%20generated%20image%20for%20358cf858-3a81-469e-a435-f89f4762f27a-a6fa466d-6383-4294-9930-dc02ba653c71.png" alt="" class="image" />
+      </igx-card-media>
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          data.name
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <p class="content">
+          data.description
+        </p>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="button-mrpksb">
+            <igx-icon>
+              location_on
+            </igx-icon>
+            <span>Ver en Mapa</span>
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>

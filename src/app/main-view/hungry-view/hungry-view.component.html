@@ -1,0 +1,40 @@
+<div class="column-layout hungry_page_content">
+  <h3 class="content">
+    HUNGRY
+  </h3>
+  <igx-input-group type="border" class="food_search_input">
+    <input type="text" [(ngModel)]="value" placeholder="Buscar restaurantes o food trucks..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+  @for (item of localEatsGuideRestaurants; track item) {
+    <igx-card class="food_card_template">
+      <igx-card-media height="250px" class="media-content">
+        <img src="/assets/Auto%20generated%20image%20for%2019cfc7d5-37b5-440e-8c56-4e451ae0a509-caa7422a-10e2-4e64-9554-9a26e110fc6d.png" alt="" class="image" />
+      </igx-card-media>
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          data.name
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          data.cuisine
+        </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <p class="content">
+          data.rating
+        </p>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="button-a0ubml">
+            <igx-icon>
+              directions
+            </igx-icon>
+            <span>Cómo Llegar</span>
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>

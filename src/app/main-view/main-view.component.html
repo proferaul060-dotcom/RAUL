@@ -1,0 +1,65 @@
+<igx-navbar class="main_nav_bar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="mainnavdrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      WEEKEND
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat">
+    <igx-icon>
+      search
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      favorite
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      more_vert
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="row-layout main_content_row">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #mainnavdrawer class="main_nav_drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [routerLink]="[`/main-view/profile-view`]" [active]="isActive(`/main-view/profile-view`)">
+        <span>Mi Perfil</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/home-view`]" [active]="isActive(`/main-view/home-view`)">
+        <span>Inicio</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/tourism-view`]" [active]="isActive(`/main-view/tourism-view`)">
+        <span>Turismo</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/events-view`]" [active]="isActive(`/main-view/events-view`)">
+        <span>Eventos</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/weekly-happenings-view`]" [active]="isActive(`/main-view/weekly-happenings-view`)">
+        <span>Semanal</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/gastronomy-view`]" [active]="isActive(`/main-view/gastronomy-view`)">
+        <span>Gastronomía</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/chat-view`]" [active]="isActive(`/main-view/chat-view`)">
+        <span>Chat</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/publications-view`]" [active]="isActive(`/main-view/publications-view`)">
+        <span>Publicaciones</span>
+      </div>
+      <div igxDrawerItem [routerLink]="[`/main-view/hungry-view`]" [active]="isActive(`/main-view/hungry-view`)">
+        <span>HUNGRY</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="main_page_container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

@@ -1,0 +1,36 @@
+<div class="column-layout events_page_content">
+  <h3 class="content">
+    Eventos
+  </h3>
+  @for (item of upcomingConcertsPartiesUpcomingConcerts; track item) {
+    <igx-card class="event_card_template">
+      <igx-card-media height="250px" class="media-content">
+        <img src="/assets/Auto%20generated%20image%20for%20737a5599-9b61-4492-bd53-2a9cd8e29b26-8d208c66-26cf-41ab-8dad-5dc186042bbd.png" alt="" class="image" />
+      </igx-card-media>
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          data.name
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          data.date
+        </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <p class="content">
+          data.description
+        </p>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="button-y1h4hn">
+            <igx-icon>
+              calendar_today
+            </igx-icon>
+            <span>Añadir al Calendario</span>
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>

@@ -1,0 +1,20 @@
+<div class="column-layout profile_content_column">
+  <h3 class="profile_title">
+    Mi Perfil
+  </h3>
+  <igx-input-group type="border" class="profile_name_input">
+    <input type="text" [(ngModel)]="value" placeholder="Tu nombre" igxInput />
+    <label igxLabel>Nombre Completo</label>
+  </igx-input-group>
+  <igx-input-group type="email" class="profile_name_input">
+    <input type="text" [(ngModel)]="value1" placeholder="Tu correo electrónico" igxInput />
+    <label igxLabel>Correo Electrónico</label>
+  </igx-input-group>
+  <igx-input-group type="phone" class="profile_name_input">
+    <input type="text" [(ngModel)]="value2" placeholder="Tu número de teléfono" igxInput />
+    <label igxLabel>Número de Teléfono</label>
+  </igx-input-group>
+  <button igxButton="contained" type="button" class="save_profile_button">
+    Guardar Cambios
+  </button>
+</div>

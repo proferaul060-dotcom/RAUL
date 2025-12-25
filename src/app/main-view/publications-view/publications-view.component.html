@@ -1,0 +1,59 @@
+<div class="column-layout publications_page_content">
+  <h3 class="content">
+    Publicaciones
+  </h3>
+  <div class="row-layout new_post_row">
+    <igx-input-group type="border" class="post_comment_input">
+      <input type="text" [(ngModel)]="value" placeholder="¿Qué quieres compartir hoy?" igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <button igxIconButton="flat">
+      <igx-icon>
+        add_a_photo
+      </igx-icon>
+    </button>
+    <button igxButton="contained" type="button" class="publish_button">
+      Publicar
+    </button>
+  </div>
+  @for (item of socialMediaPostsSocialMediaPosts; track item) {
+    <igx-card class="post_card_template">
+      <igx-card-media height="400px" class="media-content">
+        <img src="/assets/Auto%20generated%20image%20for%20d698e916-6222-48d5-8a2e-6c8babb4d837-a3f651d3-a031-439d-b03f-fb6251e66c04.png" alt="" class="image" />
+      </igx-card-media>
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          data.userName
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          hace 5 minutos
+        </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <p class="content">
+          data.postText
+        </p>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart></ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite_border
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              comment
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>

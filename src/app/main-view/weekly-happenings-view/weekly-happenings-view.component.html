@@ -1,0 +1,36 @@
+<div class="column-layout weekly_page_content">
+  <h3 class="content">
+    Semanal
+  </h3>
+  @for (item of laBoqueriaMarketFiestaWeeklyRegionalFestivities; track item) {
+    <igx-card class="weekly_card_template">
+      <igx-card-media height="250px" class="media-content">
+        <img src="/assets/Auto%20generated%20image%20for%208d36f4be-fab9-4c9c-93df-8270ff1bf82c-a9df95c0-20f7-4899-99da-83bb2ac63326.png" alt="" class="image" />
+      </igx-card-media>
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          data.region
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          data.event
+        </h5>
+      </igx-card-header>
+      <igx-card-content class="body-content">
+        <p class="content">
+          data.description
+        </p>
+      </igx-card-content>
+      <igx-card-actions class="actions-content">
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="button-qof7bj">
+            <igx-icon>
+              info
+            </igx-icon>
+            <span>Más Información</span>
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+  }
+</div>

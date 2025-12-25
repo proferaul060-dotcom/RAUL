@@ -1,0 +1,3 @@
+export const TheGourmetSpot: Record<string, any> = {
+  'LocalRestaurantsType': [{"name":"The Green Fork","cuisine_type":"Vegetarian","rating":4.7,"image_url":"https://example.com/images/green_fork_dish.jpg"},{"name":"Bella Pasta","cuisine_type":"Italian","rating":4.5,"image_url":"https://example.com/images/bella_pasta_dish.jpg"},{"name":"Sushi Zen","cuisine_type":"Japanese","rating":4.8,"image_url":"https://example.com/images/sushi_zen_dish.jpg"},{"name":"Spice Route","cuisine_type":"Indian","rating":4.6,"image_url":"https://example.com/images/spice_route_dish.jpg"},{"name":"La Taqueria","cuisine_type":"Mexican","rating":4.4,"image_url":"https://example.com/images/la_taqueria_dish.jpg"}],
+};

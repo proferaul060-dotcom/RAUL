@@ -1,3 +1,0 @@
-export const Generate3UserPostsWithAuthorProfilePicTe: Record<string, any> = {
-  'PostsType': [{"post_id":1,"author":"Alice Johnson","profile_pic":"https://example.com/profiles/alice.jpg","text":"Just visited the Grand Canyon! The views are absolutely breathtaking.","image":"https://example.com/images/grand_canyon.jpg"},{"post_id":2,"author":"Mark Thompson","profile_pic":"https://example.com/profiles/mark.jpg","text":"Homemade pizza night! Nothing beats fresh ingredients and good company.","image":"https://example.com/images/pizza_night.jpg"},{"post_id":3,"author":"Sofia Ramirez","profile_pic":"https://example.com/profiles/sofia.jpg","text":"Sunset at the beach is my favorite way to unwind after a long day.","image":"https://example.com/images/beach_sunset.jpg"}],
-};
